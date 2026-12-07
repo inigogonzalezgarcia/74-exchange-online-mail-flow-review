@@ -1,0 +1,8 @@
+Name,Direction,ConnectorType,Enabled,SenderDomains,SenderIPAddresses,RequireTls,RestrictDomainsToIPAddresses,RestrictDomainsToCertificate,TlsSettings,SmartHosts,RecipientDomains,LastUsed,Comment
+Scanners and ERP relay,Inbound,OnPremises,True,,10.20.0.0/16,False,False,False,,,,2026-12-07,Multifunction printers and the ERP
+Fabrikam Freight (EDI notices),Inbound,Partner,True,*,,False,False,False,,,,2026-12-04,Set up for the EDI pilot
+Contoso Bank,Inbound,Partner,True,contosobank.example,198.51.100.10;198.51.100.11,True,True,False,,,,2026-12-07,Bank statements
+Old SMTP relay (2019),Inbound,OnPremises,True,,192.168.10.25/32,False,False,False,,,,2026-03-02,
+To Tailspin Logistics,Outbound,Partner,True,,,,,,,mx.tailspin-logistics.example,tailspin-logistics.example,2026-12-07,Delivery notes
+To Contoso Bank,Outbound,Partner,True,,,,,,DomainValidation,mail.contosobank.example,contosobank.example,2026-12-05,Payment files
+Mail filtering trial,Outbound,Partner,False,,,,,,CertificateValidation,outbound.filter-trial.example,*,2025-09-30,Trial ended

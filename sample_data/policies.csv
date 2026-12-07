@@ -1,0 +1,3 @@
+Name,AutoForwardingMode,AppliesTo
+Default,Automatic,
+Sales - external forwarding,On,the Sales team group

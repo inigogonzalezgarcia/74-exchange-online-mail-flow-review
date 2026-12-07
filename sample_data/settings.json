@@ -1,0 +1,24 @@
+{
+  "organisation": "Northwind Traders",
+  "review": "2026-12-07 18:00:00",
+  "internal_domains": [
+    "northwindtraders.example"
+  ],
+  "allowed_forward_domains": [
+    "tailspin-logistics.example"
+  ],
+  "quota_amber_pct": 85.0,
+  "quota_red_pct": 95.0,
+  "shared_free_gb": 50.0,
+  "stale_rule_days": 180,
+  "unused_connector_days": 90,
+  "wide_range_bits": 24,
+  "score_amber": 95.0,
+  "score_red": 90.0,
+  "previous_score": 91.3,
+  "owners": {
+    "security": "Security team",
+    "messaging": "Messaging team",
+    "desk": "Service desk lead"
+  }
+}

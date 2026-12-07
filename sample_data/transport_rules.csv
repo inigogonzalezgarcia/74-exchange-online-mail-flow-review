@@ -1,0 +1,12 @@
+Priority,Name,State,Mode,SetSCL,SenderDomainIs,SenderIpRanges,BlindCopyTo,Comments,WhenChanged
+0,Disclaimer on external mail,Enabled,Enforce,,,,,"Legal disclaimer, requested by Legal (CHG-1022)",2024-04-15
+1,Bank notifications - skip spam,Enabled,Enforce,-1,bancoejemplo.example,,,,2021-03-09
+2,Allow newsletter platform,Enabled,Enforce,-1,,203.0.113.0/27,,"Marketing newsletter tool sending as us, CHG-2214",2025-05-20
+3,Copy to old archive,Enabled,Enforce,,,,journal@archiver-legacy.example,"Archive vendor, contract ended in 2024",2020-10-02
+4,Block executable attachments,Enabled,Enforce,,,,,"Security baseline, CHG-1876",2025-01-13
+5,Tag external senders,Enabled,Enforce,,,,,"Security baseline, CHG-1876",2025-01-13
+6,Encrypt mail to HR,Enabled,Enforce,,,,,,2023-02-27
+7,CEO name used by an external sender,Enabled,Enforce,,,,,,2023-09-18
+8,Test - IBAN in outgoing mail,Enabled,AuditAndNotify,,,,,DLP test for Finance,2025-06-03
+9,Old disclaimer 2022,Disabled,Enforce,,,,,Replaced by rule 0,2022-11-21
+10,Temporary block of .zip (incident),Disabled,Enforce,,,,,Incident INC-30412,2025-02-11

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/
+
+# Local data and generated output (your real exports stay out of Git;
+# the fictional files in sample_data/ are committed on purpose)
+/output/
+/mailboxes*.csv
+/permissions*.csv
+/inbox_rules*.csv
+/transport_rules*.csv
+/connectors*.csv
+/policies*.csv
+/settings.json
+/data/
+/logs/
+/report.png
+
+# Secrets
+.env
+*.token
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
